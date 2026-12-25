@@ -1,0 +1,43 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Weights, datasets, and experiment outputs
+outputs/
+checkpoints/
+results/
+wandb/
+JevAgent-SFT/
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.tar
+*.tar.gz
+
+# Local authentication, temporary data and diagnostics
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.jsonl
+*.jsonl.gz
+.cache/
+.ruff_cache/
+secrets/
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/

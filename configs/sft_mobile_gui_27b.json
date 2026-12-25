@@ -1,0 +1,31 @@
+{
+  "init_model": "taoszhang/JevAgent-Base-27B",
+  "epochs": 2,
+  "max_steps": 248,
+  "global_batch_size": 512,
+  "micro_batch_size": 8,
+  "token_budget": 16384,
+  "max_input_length": 32768,
+  "length_window": 8192,
+  "pad_multiple": 128,
+  "lr": 2e-06,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.15,
+  "max_grad_norm": 1.0,
+  "seed": 20260920,
+  "freeze_vision": true,
+  "gradient_checkpointing": true,
+  "fsdp_shard_size": 0,
+  "compute_dtype": "bfloat16",
+  "backbone_export_dtype": "bfloat16",
+  "readout_export_dtype": "bfloat16",
+  "image_min_pixels": 65536,
+  "image_max_pixels": 1638400,
+  "source_weights": {
+    "android_world": 2
+  },
+  "save_every": 248,
+  "export_final": true,
+  "wandb": "disabled",
+  "conv_backend": "auto"
+}

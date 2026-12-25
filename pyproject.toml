@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=77.0.3", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jev-agent"
+version = "0.1.0"
+description = "JevAgent: Bringing Decision Models into Agent Systems (Inference, Representative Evaluation, and SFT)"
+readme = "README.md"
+license = "Apache-2.0 AND MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.txt"]
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.6.0",
+    "torchvision>=0.21.0",
+    "transformers>=5.16.0",
+    "accelerate>=1.2.0",
+    "safetensors>=0.4.5",
+    "huggingface_hub>=0.27.0",
+    "Pillow>=10.0.0",
+    "numpy>=1.24.0",
+]
+
+[project.optional-dependencies]
+crafter = [
+    "crafter>=1.8.0",
+    "scipy>=1.10.0",
+    "imageio>=2.31.0",
+]
+train = [
+    "wandb>=0.18.0",
+]
+fla = [
+    "flash-linear-attention>=0.4.0",
+]
+dev = [
+    "pytest>=8.0.0",
+]
+all = [
+    "crafter>=1.8.0",
+    "scipy>=1.10.0",
+    "imageio>=2.31.0",
+    "wandb>=0.18.0",
+    "pytest>=8.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["jev_agent*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
